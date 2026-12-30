@@ -34,9 +34,9 @@ jobs:
           python-version: "3.12"
 
       - name: Install the dependencies
-        run: pip install -r requirements.txt -r requirements-dev.txt
+        run: run: pip install -r requirements.txt
 
       - name: Run the tests
         run: python -m pytest -v
         env:
-          DATABASE_URL: postgresql://postgres:postgres@localhost:5432/notes_test
+          DATABASE_URL: postgresql://postgres:postgres@localhost:5432/notes_tet
