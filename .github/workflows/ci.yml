@@ -1,14 +1,3 @@
-name: CI
-
-on:
-  push:
-  pull_request:
-
-jobs:
-  test:
-    name: Run the tests
-    runs-on: ubuntu-latest
-
     services:
       postgres:
         image: postgres:16
@@ -34,9 +23,9 @@ jobs:
           python-version: "3.12"
 
       - name: Install the dependencies
-        run: run: pip install -r requirements.txt
+        run: pip install -r requirements.txt
 
       - name: Run the tests
         run: python -m pytest -v
         env:
-          DATABASE_URL: postgresql://postgres:postgres@localhost:5432/notes_tet
+          DATABASE_URL: postgresql://postgres:postgres@localhost:5432/notes_test
