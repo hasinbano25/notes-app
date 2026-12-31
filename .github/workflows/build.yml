@@ -33,7 +33,7 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           context: .
-          file: ./dockerfile.yaml
+          file: ./Dockerfile
           push: true
           tags: |
             ${{ env.IMAGE }}:${{ github.sha }}
